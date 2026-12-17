@@ -27,12 +27,12 @@ export const experience: Job[] = [
     type: 'work',
     role: 'Course Consultant',
     company: 'Department of Informatics, University of Bergen',
-    //companyUrl: 'https://www.uib.no/en/faculty-of-science-and-technology/the-department-of-informatics',
+    companyUrl: 'https://www.uib.no/en/faculty-of-science-and-technology/the-department-of-informatics',
     start: '2026-01',
     end: 'Present',
-    summary: 'Group leader responsible for planning and running group sessions, giving academic guidance, and grading assignments.',
-    highlights: ['Autumn 2026: INF105 Independent Computer Technology', 'Spring 2026: INF142 Computer Networks'],
-    tags: ['JavaScript', 'CSS', 'HTML', 'Python', 'Virtual Machines', 'Networking'],
+    summary: 'Group lexxader responsible for planning and running group sessions, giving academic guidance, and grading assignments.',
+    highlights: ['Spring 2027: INF100 Introduction to Programming','Autumn 2026: INF105 Independent Computer Technology', 'Spring 2026: INF142 Computer Networks'],
+    tags: ['Python', 'JavaScript', 'CSS', 'HTML', 'Virtual Machines', 'Networking'],
   },
 
   // Volunteer experience
