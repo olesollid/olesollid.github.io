@@ -6,7 +6,7 @@
 
 <section id="projects" class="section">
   <div class="container">
-    <h2 class="section-title">Side projects</h2>
+    <h2 class="section-title">Projects</h2>
     <div class="list">
       {#each projects as project}
         <article>
