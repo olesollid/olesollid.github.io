@@ -31,7 +31,7 @@ export const experience: Job[] = [
     start: '2026-01',
     end: 'Present',
     summary: 'Group leader responsible for planning and running group sessions, giving academic guidance, and grading assignments.',
-    highlights: ['Spring 2027: INF100 Introduction to Programming','Autumn 2026: INF105 Independent Computer Technology', 'Spring 2026: INF142 Computer Networks'],
+    highlights: ['Spring 2027: INF100 Introduction to Programming','Autumn 2026: INF105 Independent Computing', 'Spring 2026: INF142 Computer Networks'],
     tags: ['Python', 'JavaScript', 'CSS', 'HTML', 'Virtual Machines', 'Networking'],
   },
 
