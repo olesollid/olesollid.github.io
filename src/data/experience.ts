@@ -18,7 +18,7 @@ export const experience: Job[] = [
     companyUrl: 'https://www.sikt.no/en',
     start: '2025-06',
     end: 'Present',
-    summary: "Internship in the summers of 2025 and 2026, now part-time alongside my studies. I handle internal IT support, troubleshooting and hardware, and manage endpoints and users with Intune and Microsoft 365.",
+    summary: "Full-time internship in the summers of 2025 and 2026, along with a part-time position during my studies. I handle internal IT support, troubleshooting and hardware, and manage endpoints and users with Intune and Microsoft 365.",
     highlights: ["Built a RAG agent that lets employees search internal documentation in natural language.",
     "When it couldn't solve a problem, it summarized the conversation and prefilled a helpdesk ticket, so no one had to explain their issue twice.",],
     tags: ['Microsoft 365', 'Azure', 'Hardware', 'Intune', 'RAG'],
